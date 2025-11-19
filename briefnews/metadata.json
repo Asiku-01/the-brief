@@ -1,0 +1,5 @@
+{
+  "name": "Gemini News Brief",
+  "description": "A minimalist, AI-curated global news application offering real-time updates across multiple categories with verified source grounding.",
+  "requestFramePermissions": []
+}
